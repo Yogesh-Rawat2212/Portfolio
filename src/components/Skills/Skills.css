@@ -1,0 +1,70 @@
+.skills {
+  background-color: #0a192f;
+  padding: 100px 10%;
+  text-align: center;
+  overflow: hidden; /* hides overflow during animation */
+}
+
+.section-title {
+  color: #64ffda;
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+/* ===== Marquee Container ===== */
+.skills-marquee {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.skills-track {
+  display: flex;
+  gap: 60px;
+  animation: scroll 20s linear infinite;
+  width: max-content;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); } /* scroll half, since we duplicated */
+}
+
+/* ===== Each Skill Item ===== */
+.skill-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ccd6f6;
+  min-width: 120px;
+}
+
+.skill-item .icon {
+  font-size: 3rem;
+  color: #64ffda;
+  margin-bottom: 8px;
+  transition: transform 0.3s ease;
+}
+
+.skill-item:hover .icon {
+  transform: scale(1.2);
+}
+
+.skill-item span {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .skill-item .icon {
+    font-size: 2.2rem;
+  }
+  .skills-track {
+    gap: 40px;
+    animation-duration: 25s;
+  }
+}

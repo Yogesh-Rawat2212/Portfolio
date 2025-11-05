@@ -1,0 +1,119 @@
+.education {
+  background-color: #0a192f;
+  padding: 100px 10%;
+  color: #ccd6f6;
+}
+
+.section-title {
+  color: #64ffda;
+  font-size: 2rem;
+  margin-bottom: 50px;
+  text-align: center;
+  position: relative;
+}
+
+/* Timeline Container */
+.timeline {
+  position: relative;
+  margin: auto;
+  max-width: 900px;
+}
+
+/* Center Line */
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 2px;
+  background-color: #64ffda;
+  top: 0;
+  bottom: 0;
+  left: 20px;
+}
+
+/* Each Item */
+.timeline-item {
+  display: flex;
+  position: relative;
+  margin-bottom: 50px;
+  padding-left: 60px;
+}
+
+/* Dot on Timeline */
+.timeline-dot {
+  position: absolute;
+  left: 12px;
+  top: 20px;
+  background-color: #64ffda;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+  z-index: 2;
+}
+
+/* ✅ Equal Width + Proper Height Cards */
+.timeline-content {
+  background-color: #112240;
+  width: 85%;              /* ✅ same width for all */
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+  min-height: 160px;       /* ✅ rectangular look */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.timeline-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px #64ffda;
+}
+
+/* Typography */
+.timeline-content h3 {
+  color: #ccd6f6;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.timeline-content h4 {
+  color: #a8b2d1;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.duration {
+  display: inline-block;
+  color: #64ffda;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.timeline-content p {
+  color: #a8b2d1;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .timeline::after {
+    left: 15px;
+  }
+
+  .timeline-item {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-left: 50px;
+  }
+
+  .timeline-content {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .timeline-dot {
+    left: 15px;
+    top: 10px;
+  }
+}
